@@ -1,0 +1,20 @@
+# ---- Phase 1 ----
+streamlit
+pymupdf
+pandas
+numpy
+plotly
+python-dotenv
+sentence-transformers
+# ---- Phase 2 ----
+groq
+youtube-transcript-api
+# ---- Phase 3 (Tamil audio fallback) ----
+yt-dlp
+# faster-whisper   # optional: only if you want local Whisper (no 25 MB limit)
+# ---- Phase 4 ----
+chromadb
+# ---- Phase 5 ----
+fpdf2
+# ---- Phase 6 ----
+pytest
